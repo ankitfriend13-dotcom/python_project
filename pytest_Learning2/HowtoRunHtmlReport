@@ -1,0 +1,8 @@
+Need to install the html plugin
+
+pip install pytest-html
+
+To run the report
+pytest - -html=report.html
+
+copy the path of the html and paste in the browser
